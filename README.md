@@ -37,6 +37,7 @@ Static websites are fast, secure, and easy to maintain. This list includes servi
 - [Firebase Hosting](https://firebase.google.com/products/hosting) – Google-backed static site hosting with CDN.
 - [GitLab Pages](https://docs.gitlab.com/ee/user/project/pages/) – Static site hosting from GitLab repositories.
 - [Sevalla](https://sevalla.com/static-site-hosting/) – Free static site hosting with Git-based deploys and a global edge network.
+- [FileShare Pro](https://file-share-pro.com/) – Upload an HTML file or folder and get a shareable link, with comments from viewers who do not need an account.
 
 ## CMS for Static Sites
 
