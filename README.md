@@ -88,6 +88,7 @@ Static websites are fast, secure, and easy to maintain. This list includes servi
 ## Analytics
 
 - [Plausible](https://plausible.io/) – Simple, privacy-friendly analytics.
+- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) – Hosted website analytics with cookieless page-view tracking and custom events.
 - [Umami](https://umami.is/) – Open-source analytics.
 - [GoatCounter](https://www.goatcounter.com/) – Lightweight web analytics.
 - [Fathom](https://usefathom.com/) – Privacy-focused, GDPR-compliant analytics.
