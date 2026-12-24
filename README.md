@@ -84,6 +84,7 @@ Static websites are fast, secure, and easy to maintain. This list includes servi
 - [Snipcart](https://snipcart.com/) – Add a shopping cart to any static site.
 - [Shopify Buy Button](https://shopify.dev/custom-storefronts/buy-button-js) – Embed Shopify into static sites.
 - [Foxy.io](https://www.foxy.io/) – Customizable e-commerce for any site.
+- [Plandalf](https://plandalf.com/) – Checkouts you add to any static page, paid into your own Stripe account.
 
 ## Analytics
 
