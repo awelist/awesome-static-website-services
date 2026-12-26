@@ -104,6 +104,7 @@ Static websites are fast, secure, and easy to maintain. This list includes servi
 - [Smashing Magazine – Why Static Sites Are Back](https://www.smashingmagazine.com/2017/03/static-site-generators/)
 - [Jamstack Community](https://jamstack.org/community/)
 - [Netlify Blog](https://www.netlify.com/blog/) – Tips and updates on Jamstack and static hosting.
+- [Cloudflare Pages vs Vercel vs Netlify 免费档对比 2026](https://vpslu.com/yangmao/cloudflare-pages-vs-vercel-vs-netlify-free-2026.html) – Chinese comparison of the free tiers for static hosting on Cloudflare Pages, Vercel and Netlify.
 
 ## Related Awesome Lists
 
